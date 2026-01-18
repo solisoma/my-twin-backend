@@ -1,0 +1,24 @@
+# Core AI/ML Libraries
+openai>=1.0.0
+sentence-transformers>=2.2.0
+
+# LangChain Ecosystem
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+langchain-text-splitters>=0.0.1
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.0.1
+
+# Vector Database
+chromadb>=0.4.0
+
+fastapi
+uvicorn
+
+# Utilities
+python-dotenv>=1.0.0
+
+# HuggingFace Dependencies
+huggingface-hub>=0.19.0
+transformers>=4.35.0
+

@@ -1,0 +1,15 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        SERVER_PORT: ${SERVER_PORT}
+    container_name: twin-backend
+    command: uvicorn index:app --host 0.0.0.0 --port ${SERVER_PORT}
+    restart: always
+    env_file:
+      - .env
+    ports:
+      - "${SERVER_PORT}:${SERVER_PORT}"
+    volumes:
+      - .:/usr/src/app

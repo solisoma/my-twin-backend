@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project Specific
+vector_db/
+*.db
+*.sqlite3
+*.log
+
+# Jupyter Notebooks (if you add any)
+.ipynb_checkpoints
+
+# Testing (if you add tests)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model cache (HuggingFace models)
+models/
+.cache/
+
+.vercel
+
+.vercel

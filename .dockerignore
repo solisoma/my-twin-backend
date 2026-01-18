@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / frontend junk (if any)
+node_modules/
+dist/
+build/
+vector_db/
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
